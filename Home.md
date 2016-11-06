@@ -2,13 +2,13 @@
 
  This page details the instalation procedure to get one avea light run.
 
-Yes, you are right, you have to install homebridge, and then paste the avea_node lib inside the node_modules folder. You can do this with the git command in one step.
+First you have to install homebridge, and then paste the avea_node lib inside the node_modules folder. You can do this with the git command in one step.
 
     root@osmc:/.../node_modules/# git clone https://github.com/Marmelatze/avea_node.git
     cd ..
     root@osmc:/home/osmc/Hap-NodeJS/# npm rebuild all
 
-If you have errors during compilation the solution is always the same. First check the error message and then add the module that generates the error. For sure this is going to launch one error asking for the winston package and another one for the promise-queue.
+If you have errors during compilation the solution is always the same. First check the error message and then add the module that generates the error. For sure during the instalation of this package is going to launch one error asking for the winston package and another one for the promise-queue.
 To solve this do:
 
     cd /home/osmc/Hap-NodeJS/node_modules
@@ -19,17 +19,11 @@ Please, if everything works fine, take one minute more to place a comment here s
 https://gist.github.com/elvisimprsntr/f23c76587d48be0ec4b9
 
 First connect remotely with PuTTY to the raspberry pi2b and then follow exactly this steps:
-
-> sudo su
-
-> cd /home/osmc
-
-> apt-get update && apt-get upgrade -y
-
-> apt-get remove nodejs-legacy
-
-> apt-get install git-core libnss-mdns libavahi-compat-libdnssd-dev -y
-
+    sudo su
+    cd /home/osmc
+    apt-get update && apt-get upgrade -y
+    apt-get remove nodejs-legacy
+    apt-get install git-core libnss-mdns libavahi-compat-libdnssd-dev -y
 Download the most updated version of the "node" package
 
 > wget http://node-arm.herokuapp.com/node_latest_armhf.deb
