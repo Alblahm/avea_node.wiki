@@ -5,48 +5,71 @@
 Yes, you are right, you have to install homebridge, and then paste the avea_node lib inside the node_modules folder. You can do this with the git command in one step.
 
 > root@osmc:/.../node_modules/# git clone https://github.com/Marmelatze/avea_node.git
+
 > cd ..
+
 > root@osmc:/home/osmc/Hap-NodeJS/# npm rebuild all
 
 If you have errors during compilation the solution is always the same. First check the error message and then add the module that generates the error. For sure this is going to launch one error asking for the winston package and another one for the promise-queue.
 To solve this do:
 
-cd /home/osmc/Hap-NodeJS/node_modules
-root@osmc:/.../node_modules/npm install winston
-root@osmc:/.../node_modules/npm install promise-queue
+> cd /home/osmc/Hap-NodeJS/node_modules
+
+> root@osmc:/.../node_modules/npm install winston
+
+> root@osmc:/.../node_modules/npm install promise-queue
+
 Please, if everything works fine, take one minute more to place a comment here saying whether it worked or not. And include the version of kodi/osmc you have used. In my case I've installed Hap-Node following the instructions from this web page (I've corrected some missed details):
 https://gist.github.com/elvisimprsntr/f23c76587d48be0ec4b9
 
 First connect remotely with PuTTY to the raspberry pi2b and then follow exactly this steps:
 
-sudo su
-cd /home/osmc
-apt-get update && apt-get upgrade -y
-apt-get remove nodejs-legacy
-apt-get install git-core libnss-mdns libavahi-compat-libdnssd-dev -y
+> sudo su
+
+> cd /home/osmc
+
+> apt-get update && apt-get upgrade -y
+
+> apt-get remove nodejs-legacy
+
+> apt-get install git-core libnss-mdns libavahi-compat-libdnssd-dev -y
+
 Download the most updated version of the "node" package
 
-wget http://node-arm.herokuapp.com/node_latest_armhf.deb
-dpkg -i node_latest_armhf.deb
+> wget http://node-arm.herokuapp.com/node_latest_armhf.deb
+
+> dpkg -i node_latest_armhf.deb
+
 Check the versions of the packages installed on your raspberry ...
 
-node -v && npm -v
+> node -v && npm -v
+
 v4.2.1
 2.14.7
 Add all the neccesary packages...
 
-npm install -g node-gyp
-git clone https://github.com/KhaosT/HAP-NodeJS.git
-cd HAP-NodeJS/
-npm install node-persist && npm install srp && npm install mdns 
-npm install debug && npm install curve25519-n && npm install ip 
-npm install ed25519 && npm install request && npm install noble 
-npm install onecolor
-npm rebuild
+> npm install -g node-gyp
+
+> git clone https://github.com/KhaosT/HAP-NodeJS.git
+
+> cd HAP-NodeJS/
+
+> npm install node-persist && npm install srp && npm install mdns 
+
+> npm install debug && npm install curve25519-n && npm install ip 
+
+> npm install ed25519 && npm install request && npm install noble 
+
+> npm install onecolor
+
+> npm rebuild
+
 Start the service as super user (it's neccessary to access the bluetooth hardware) and check that everything was correctly installed.
 
-sudo node BridgedCore.js
+> sudo node BridgedCore.js
+
 To see the logs you can type
 
-journalclt -f
+> journalclt -f
+
 This allows you to see the software output while you speak with siri. You can also create a service that starts this process automatically on every raspberry pi restart. There are a lot of documentation explaining how to do it.
