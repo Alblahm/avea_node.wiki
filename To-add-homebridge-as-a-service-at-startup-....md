@@ -18,7 +18,7 @@ It should be something like this ...
     root@osmc:/etc/systemd/system# ls -la
     -rw-r--r-- 1 root root 312 oct homebridge.service
 
-Inside the file "homebridge.service", change the user to root
+Inside the file **homebridge.service**, change the user to root
 
     User=root
 
@@ -26,6 +26,8 @@ you have to include the full path of the node
 
     EnvironmentFile=/etc/default/homebridge
     ExecStart=/usr/local/lib/node_modules/homebridge/bin/homebridge start $HOMEBRIDGE_OPTS
+
+_(maybe the path differs in raspbian jessie: ExecStart=/usr/lib/node_modules/homebridge/bin/homebridge start $HOMEBRIDGE_OPTS)_
 
 the first time run...
 
