@@ -33,17 +33,17 @@ _(maybe the path differs in raspbian jessie: ExecStart=/usr/lib/node_modules/hom
 
 the first time run...
 
-    systemctl daemon-reload
-    systemctl enable homebridge
-    systemctl start homebridge
+    sudo systemctl daemon-reload
+    sudo systemctl enable homebridge
+    sudo systemctl start homebridge
 
 Everytime you want to check the service state use ...
 
-    systemctl status homebridge
+    sudo systemctl status homebridge
 
 To stop de service use ...
 
-    systemctl stop homebridge
+    sudo systemctl stop homebridge
 
 To see the log output you can use this, and this log is timestamped !!! The second one only shows the log info for the service homebridge.
 
