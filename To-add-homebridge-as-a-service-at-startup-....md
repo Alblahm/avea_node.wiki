@@ -1,17 +1,15 @@
 The instructions to create this service are really simple but are very usefull, because every time the raspberry is restarted, the service is also restarted. Also if any error happens the service restarts automatically. You can download the config files from here:
 [https://gist.github.com/johannrichard/0ad0de1feb6adb9eb61a/#file-homebridge](https://gist.github.com/johannrichard/0ad0de1feb6adb9eb61a/#file-homebridge)
 
-I paste here the full steps:
-
-To add homebridge as a service at startup ...
-
 paste the config files in the correct folders, you can find the files in:
 
-cp /pathToDownloadedFiles/homebridge /etc/default
-cp /pathToDownloadedFiles/homebridge.service /etc/systemd/system
-#change the required access of the files ...
+    cp /pathToDownloadedFiles/homebridge /etc/default
+    cp /pathToDownloadedFiles/homebridge.service /etc/systemd/system
 
-chmod 644 /etc/systemd/system/homebridge.service
+Change the required access of the files ...
+
+    chmod 644 /etc/systemd/system/homebridge.service
+
 It should be something like this ...
 root@osmc:/etc/default# ls -la
 -rw-r--r-- 1 root root 368 oct 2 21:59 homebridge
