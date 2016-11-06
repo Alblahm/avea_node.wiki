@@ -20,6 +20,8 @@ It should be something like this ...
 
 Inside the file **homebridge.service**, change the user to root
 
+    sudo nano /etc/systemd/system/homebridge.service
+
     User=root
 
 you have to include the full path of the node 
