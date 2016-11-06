@@ -2,7 +2,10 @@
 
  This page details the instalation procedure to get one avea light run.
 
-First you have to install homebridge, and then paste the avea_node lib inside the node_modules folder. You can do this with the git command in one step.
+First you have to install HAP-NodeJS, an implementation of HomeKit Accessory Server
+[HAP-NodeJS](https://github.com/KhaosT/HAP-NodeJS).
+
+Then paste the avea_node lib inside the node_modules folder. You can do this with the git command in one step.
 
     root@osmc:/.../node_modules/# git clone https://github.com/Marmelatze/avea_node.git
     cd ..
