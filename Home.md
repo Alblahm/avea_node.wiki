@@ -11,11 +11,9 @@ Yes, you are right, you have to install homebridge, and then paste the avea_node
 If you have errors during compilation the solution is always the same. First check the error message and then add the module that generates the error. For sure this is going to launch one error asking for the winston package and another one for the promise-queue.
 To solve this do:
 
-> cd /home/osmc/Hap-NodeJS/node_modules
-
-> root@osmc:/.../node_modules/npm install winston
-
-> root@osmc:/.../node_modules/npm install promise-queue
+    cd /home/osmc/Hap-NodeJS/node_modules
+    root@osmc:/.../node_modules/npm install winston
+    root@osmc:/.../node_modules/npm install promise-queue
 
 Please, if everything works fine, take one minute more to place a comment here saying whether it worked or not. And include the version of kodi/osmc you have used. In my case I've installed Hap-Node following the instructions from this web page (I've corrected some missed details):
 https://gist.github.com/elvisimprsntr/f23c76587d48be0ec4b9
