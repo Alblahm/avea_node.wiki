@@ -28,40 +28,32 @@ First connect remotely with PuTTY to the raspberry pi2b and then follow exactly 
 
 Download the most updated version of the "node" package
 
-> wget http://node-arm.herokuapp.com/node_latest_armhf.deb
-
-> dpkg -i node_latest_armhf.deb
+    wget http://node-arm.herokuapp.com/node_latest_armhf.deb
+    dpkg -i node_latest_armhf.deb
 
 Check the versions of the packages installed on your raspberry ...
 
-> node -v && npm -v
+    node -v && npm -v
 
 v4.2.1
 2.14.7
 Add all the neccesary packages...
 
-> npm install -g node-gyp
-
-> git clone https://github.com/KhaosT/HAP-NodeJS.git
-
-> cd HAP-NodeJS/
-
-> npm install node-persist && npm install srp && npm install mdns 
-
-> npm install debug && npm install curve25519-n && npm install ip 
-
-> npm install ed25519 && npm install request && npm install noble 
-
-> npm install onecolor
-
-> npm rebuild
+    npm install -g node-gyp
+    git clone https://github.com/KhaosT/HAP-NodeJS.git
+    cd HAP-NodeJS/
+    npm install node-persist && npm install srp && npm install mdns 
+    npm install debug && npm install curve25519-n && npm install ip 
+    npm install ed25519 && npm install request && npm install noble 
+    npm install onecolor
+    npm rebuild
 
 Start the service as super user (it's neccessary to access the bluetooth hardware) and check that everything was correctly installed.
 
-> sudo node BridgedCore.js
+    sudo node BridgedCore.js
 
 To see the logs you can type
 
-> journalclt -f
+    journalclt -f
 
 This allows you to see the software output while you speak with siri. You can also create a service that starts this process automatically on every raspberry pi restart. There are a lot of documentation explaining how to do it.
