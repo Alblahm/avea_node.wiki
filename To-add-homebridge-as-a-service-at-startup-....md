@@ -47,11 +47,11 @@ To stop de service use ...
 
 To see the log output you can use this, and this log is timestamped !!! The second one only shows the log info for the service homebridge.
 
-    journalctl -f
-    journalctl -f -u homebridge
+    sudo journalctl -f
+    sudo journalctl -f -u homebridge
 
 To update the files, I usually edit the accessory files and then run this on the console :
 
-    systemctl stop homebridge && sleep 3 && systemctl start homebridge && journalctl -f -u homebridge
+    sudo systemctl stop homebridge && sleep 3 && systemctl start homebridge && journalctl -f -u homebridge
 
 This line makes all the steps, stops the service, wait a second, and restart the service. This means that it reloads the node service with the updated accessories.
