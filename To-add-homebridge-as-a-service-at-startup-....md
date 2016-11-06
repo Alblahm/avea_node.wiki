@@ -18,7 +18,7 @@ It should be something like this ...
     root@osmc:/etc/systemd/system# ls -la
     -rw-r--r-- 1 root root 312 oct homebridge.service
 
-Inside the "homebridge.service", change the user to root
+Inside the file "homebridge.service", change the user to root
 
     User=root
 
