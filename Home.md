@@ -5,6 +5,7 @@
 Yes, you are right, you have to install homebridge, and then paste the avea_node lib inside the node_modules folder. You can do this with the git command in one step.
 
  > root@osmc:/.../node_modules/# git clone https://github.com/Marmelatze/avea_node.git
+
  > cd ..
  > root@osmc:/home/osmc/Hap-NodeJS/# npm rebuild all
 
