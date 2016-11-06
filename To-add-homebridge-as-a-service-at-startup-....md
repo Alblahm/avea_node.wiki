@@ -1,5 +1,5 @@
 The instructions to create this service are really simple but are very usefull, because every time the raspberry is restarted, the service is also restarted. Also if any error happens the service restarts automatically. You can download the config files from here:
-https://gist.github.com/johannrichard/0ad0de1feb6adb9eb61a/#file-homebridge
+[https://gist.github.com/johannrichard/0ad0de1feb6adb9eb61a/#file-homebridge](https://gist.github.com/johannrichard/0ad0de1feb6adb9eb61a/#file-homebridge)
 
 I paste here the full steps:
 
