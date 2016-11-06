@@ -2,8 +2,7 @@
 
  This page details the instalation procedure to get one avea light run.
 
-First you have to install HAP-NodeJS, an implementation of HomeKit Accessory Server
-[HAP-NodeJS](https://github.com/KhaosT/HAP-NodeJS).
+First you have to install [HAP-NodeJS](https://github.com/KhaosT/HAP-NodeJS), an implementation of HomeKit Accessory Server.
 
 Then paste the avea_node lib inside the node_modules folder. You can do this with the git command in one step.
 
