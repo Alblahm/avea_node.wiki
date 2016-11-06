@@ -5,9 +5,7 @@
 Yes, you are right, you have to install homebridge, and then paste the avea_node lib inside the node_modules folder. You can do this with the git command in one step.
 
 > root@osmc:/.../node_modules/# git clone https://github.com/Marmelatze/avea_node.git
-
 > cd ..
-
 > root@osmc:/home/osmc/Hap-NodeJS/# npm rebuild all
 
 If you have errors during compilation the solution is always the same. First check the error message and then add the module that generates the error. For sure this is going to launch one error asking for the winston package and another one for the promise-queue.
