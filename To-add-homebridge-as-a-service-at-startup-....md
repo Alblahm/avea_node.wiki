@@ -3,12 +3,12 @@ The instructions to create this service are really simple but are very usefull, 
 
 paste the config files in the correct folders, you can find the files in:
 
-    cp /pathToDownloadedFiles/homebridge /etc/default
-    cp /pathToDownloadedFiles/homebridge.service /etc/systemd/system
+    sudo cp /pathToDownloadedFiles/homebridge /etc/default
+    sudo cp /pathToDownloadedFiles/homebridge.service /etc/systemd/system
 
 Change the required access of the files ...
 
-    chmod 644 /etc/systemd/system/homebridge.service
+    sudo chmod 644 /etc/systemd/system/homebridge.service
 
 It should be something like this ...
 
