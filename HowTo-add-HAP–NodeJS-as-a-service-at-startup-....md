@@ -44,8 +44,8 @@ To see the log output you can use the following. The second line only shows the 
     sudo journalctl -f
     sudo journalctl -f -u hap-nodejs
 
-To update the files, I usually edit the accessory files and then run this on the console :
+After editing the accessory files, restart the hap-nodejs.service to make changes effect:
 
-    sudo systemctl stop hap-nodejs && sleep 3 && systemctl start hap-nodejs && journalctl -f -u hap-nodejs
+    sudo systemctl restart hap-nodejs
 
-This line makes all the steps, stops the service, wait a second, and restart the service. This means that it reloads the node service with the updated accessories.
+Enjoy the comfort!
