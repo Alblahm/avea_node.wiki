@@ -22,7 +22,8 @@ Download the most updated version of the "node" package
 
 Install Node Package Manager (npm):
 
-    sudo apt-get install npm 
+    sudo apt-get install npm
+    sudo npm install npm@latest -g
 
 Check the versions of the packages installed on your raspberry ...
 
