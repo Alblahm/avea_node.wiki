@@ -9,16 +9,16 @@ https://gist.github.com/elvisimprsntr/f23c76587d48be0ec4b9
 
 First connect remotely with PuTTY or something like that to the raspberry pi2b and then follow exactly this steps:
 
-    sudo su
     cd /home/osmc
-    apt-get update && apt-get upgrade -y
-    apt-get remove nodejs-legacy
-    apt-get install git-core libnss-mdns libavahi-compat-libdnssd-dev -y
+    sudo apt-get update
+    sudo apt-get upgrade -y
+    sudo apt-get remove nodejs-legacy
+    sudo apt-get install git-core libnss-mdns libavahi-compat-libdnssd-dev -y
 
 Download the most updated version of the "node" package
 
     wget http://node-arm.herokuapp.com/node_latest_armhf.deb
-    dpkg -i node_latest_armhf.deb
+    sudo dpkg -i node_latest_armhf.deb
 
 Install Node Package Manager (npm):
 
