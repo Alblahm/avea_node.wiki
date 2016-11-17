@@ -1,4 +1,4 @@
-### Welcome to the avea_node wiki!
+### Welcome to the avea node wiki!
 
 This page details the instalation procedure to get one or more ElGato avea lights run, controlled by Siri.
 
