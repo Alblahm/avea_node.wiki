@@ -1,26 +1,15 @@
 # Welcome to the avea_node wiki!
 
- This page details the instalation procedure to get one or more ElGato avea lights run, controlled by Siri.
+This page details the instalation procedure to get one or more ElGato avea lights run, controlled by Siri.
 
-First you have to install [HAP-NodeJS](https://github.com/KhaosT/HAP-NodeJS), a Node.js implementation of HomeKit Accessory Server.
+You have to install [HAP-NodeJS](https://github.com/KhaosT/HAP-NodeJS), a Node.js implementation of HomeKit Accessory Server.
 
-Then paste the avea_node lib inside the node_modules folder. You can do this with the git command in one step.
-
-    root@osmc:/.../node_modules/# git clone https://github.com/Marmelatze/avea_node.git
-    cd ..
-    root@osmc:/home/osmc/Hap-NodeJS/# npm rebuild all
-
-If you have errors during compilation the solution is always the same. First check the error message and then add the module that generates the error. For sure during the instalation of this package is going to launch one error asking for the winston package and another one for the promise-queue.
-To solve this do:
-
-    cd /home/osmc/Hap-NodeJS/node_modules
-    root@osmc:/.../node_modules/npm install winston
-    root@osmc:/.../node_modules/npm install promise-queue
-
-Please, if everything works fine, take one minute more to place a comment here saying whether it worked or not. And include the version of kodi/osmc you have used. In my case I've installed Hap-Node following the instructions from this web page (I've corrected some missed details):
+In my case I've installed HAP-NodeJS following the instructions from this web page (I've corrected some missed details):
 https://gist.github.com/elvisimprsntr/f23c76587d48be0ec4b9
 
-First connect remotely with PuTTY to the raspberry pi2b and then follow exactly this steps:
+## 1. Preparations
+
+First connect remotely with PuTTY or something like that to the raspberry pi2b and then follow exactly this steps:
 
     sudo su
     cd /home/osmc
@@ -33,12 +22,20 @@ Download the most updated version of the "node" package
     wget http://node-arm.herokuapp.com/node_latest_armhf.deb
     dpkg -i node_latest_armhf.deb
 
+Install Node Package Manager (npm):
+
+    sudo apt-get install npm 
+
 Check the versions of the packages installed on your raspberry ...
 
     node -v && npm -v
 
 v4.2.1
+
 2.14.7
+
+## 2. Install HAP-NodeJS
+
 Add all the neccesary packages...
 
     npm install -g node-gyp
@@ -50,6 +47,25 @@ Add all the neccesary packages...
     npm install onecolor
     npm rebuild
 
+### 2.1 Get the avea_node library
+
+Paste the avea_node lib inside the node_modules folder. You can do this with the git command in one step.
+
+    cd node_modules
+    root@osmc:/.../node_modules/# git clone https://github.com/Marmelatze/avea_node.git
+    cd ..
+    root@osmc:/home/osmc/Hap-NodeJS/# npm rebuild all
+
+If you have errors during compilation the solution is always the same. First check the error message and then add the module that generates the error. For sure during the instalation of this package is going to launch one error asking for the winston package and another one for the promise-queue.
+To solve this do:
+
+    cd /home/osmc/Hap-NodeJS/node_modules
+    root@osmc:/.../node_modules/npm install winston
+    root@osmc:/.../node_modules/npm install promise-queue
+    node-persist debug mdns
+
+Please, if everything works fine, take one minute more to place a comment here saying whether it worked or not. And include the version of kodi/osmc you have used. 
+
 Start the service as super user (it's neccessary to access the bluetooth hardware) and check that everything was correctly installed.
 
     sudo node BridgedCore.js
@@ -59,3 +75,10 @@ To see the logs you can type
     journalclt -f
 
 This allows you to see the software output while you speak with siri. You can also create a service that starts this process automatically on every raspberry pi restart. There are a lot of documentation explaining how to do it.
+
+Now it's time to do a first test with your home app. Try to connect to the bridge and have a look on the fake devices.
+You find the pin you will be asked for in the file BridgedCore.js
+
+## 3. Configure your accessory file
+
+Have a look in the accessory folder. There you can place your `*_accessory.js` file.
