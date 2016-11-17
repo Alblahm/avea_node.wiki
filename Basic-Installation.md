@@ -60,7 +60,6 @@ To solve this do:
     cd /home/osmc/Hap-NodeJS/node_modules
     root@osmc:/.../node_modules/npm install winston
     root@osmc:/.../node_modules/npm install promise-queue
-    node-persist debug mdns
 
 Please, if everything works fine, take one minute more to place a comment here saying whether it worked or not. And include the version of kodi/osmc you have used. 
 
