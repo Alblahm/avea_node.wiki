@@ -36,7 +36,7 @@ v4.2.1
 
 Add all the neccesary packages...
 
-    npm install -g node-gyp
+    sudo npm install -g node-gyp
     git clone https://github.com/KhaosT/HAP-NodeJS.git
     cd HAP-NodeJS/
     npm install node-persist && npm install srp && npm install mdns 
