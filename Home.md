@@ -74,7 +74,9 @@ To see the logs you can type
 
     journalclt -f
 
-This allows you to see the software output while you speak with siri. You can also create a service that starts this process automatically on every raspberry pi restart. There are a lot of documentation explaining how to do it.
+This allows you to see the software output while you speak with siri. You can also create a service that starts this process automatically on every raspberry pi restart. Here it is explained how to do it:
+
+https://github.com/Alblahm/avea_node/wiki/HowTo-add-HAP–NodeJS-as-a-service-at-startup-...
 
 Now it's time to do a first test with your home app. Try to connect to the bridge and have a look on the fake devices.
 You find the pin you will be asked for in the file BridgedCore.js
