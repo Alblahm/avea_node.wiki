@@ -76,8 +76,25 @@ This allows you to see the software output while you speak with siri. You can al
 [HowTo add HAP–NodeJS as a service at startup ...](https://github.com/Alblahm/avea_node/wiki/HowTo-add-HAP–NodeJS-as-a-service-at-startup-...)
 
 Now it's time to do a first test with your home app. Try to connect to the bridge and have a look on the fake devices.
-You find the pin you will be asked for in the file BridgedCore.js
+You find the pin you will be asked for in the file BridgedCore.js (default: 031-45-154).
 
-## 3. Configure your accessory file
+## 3. Configure your avea accessory file
 
-Have a look in the accessory folder. There you can place your `*_accessory.js` file.
+Have a look in the accessory folder. You may cp the fake devices to a sub folder:
+
+    cd ~/HAP-NodeJS/accessories/
+    mkdir fake
+    mv *accessories.js ./fake
+
+Now place the avea accessory file. Try first
+
+    wget https://github.com/Alblahm/avea_node/blob/master/accessories/Sample_1Avea_EN_accessory.js
+    sudo node BridgedCore.js
+
+There you go!
+
+If you have more than one bulb try
+
+    wget https://github.com/Alblahm/avea_node/blob/master/accessories/dining_bulb_accessory.js
+
+Edit the file and rename it for each bulb.    
