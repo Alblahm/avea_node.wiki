@@ -86,15 +86,11 @@ Have a look in the accessory folder. Maybe you want to move the fake devices to 
     mkdir fake
     mv *accessory.js ./fake
 
-Now place the avea accessory file. Try first
+Now place file `Sample_1Avea_EN_accessory.js` in the accessories folder.
 
-    wget https://github.com/Alblahm/avea_node/blob/master/accessories/Sample_1Avea_EN_accessory.js
     sudo node BridgedCore.js
 
 There you go!
 
-If you have more than one bulb try
-
-    wget https://github.com/Alblahm/avea_node/blob/master/accessories/dining_bulb_accessory.js
-
+If you have more than one bulb try `dining_bulb_accessory.js`.
 Edit the file and rename it for each bulb.    
