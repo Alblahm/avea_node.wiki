@@ -84,7 +84,7 @@ Have a look in the accessory folder. You may cp the fake devices to a sub folder
 
     cd ~/HAP-NodeJS/accessories/
     mkdir fake
-    mv *accessories.js ./fake
+    mv *accessory.js ./fake
 
 Now place the avea accessory file. Try first
 
