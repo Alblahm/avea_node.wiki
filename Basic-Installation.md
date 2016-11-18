@@ -80,7 +80,7 @@ You find the pin you will be asked for in the file BridgedCore.js (default: 031-
 
 ## 3. Configure your avea accessory file
 
-Have a look in the accessory folder. You may cp the fake devices to a sub folder:
+Have a look in the accessory folder. Maybe you want to move the fake devices to a sub folder:
 
     cd ~/HAP-NodeJS/accessories/
     mkdir fake
