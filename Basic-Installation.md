@@ -93,4 +93,4 @@ Now place file `Sample_1Avea_EN_accessory.js` in the accessories folder.
 There you go!
 
 If you have more than one bulb try `dining_bulb_accessory.js`.
-Edit the file and rename it for each bulb.    
+Edit the file, make a copy and rename it for each bulb.    
