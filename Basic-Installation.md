@@ -36,7 +36,7 @@ Check the versions of the packages installed on your raspberry ...
 
 ## 2. Install HAP-NodeJS
 
-Add all the neccesary packages...
+Add all the necessary packages...
 
     sudo npm install -g node-gyp
     git clone https://github.com/KhaosT/HAP-NodeJS.git
@@ -97,5 +97,9 @@ And now everything is ready to start the service.
 
 There you go!
 
-If you have more than one bulb try `dining_bulb_accessory.js`.
-Edit the file, make a copy and rename it for each bulb.    
+If you have more than one bulb try `dining_bulb_accessory.js`. Edit the file, make a copy and rename it for each bulb.
+
+    cp ../node_modules/avea_node/accessories/dining_bulb_accessory.js ./nameLightOne_accessory.js
+
+
+  
