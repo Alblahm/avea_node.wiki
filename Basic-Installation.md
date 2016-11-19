@@ -3,6 +3,7 @@
 This page details the instalation procedure to get one or more ElGato avea lights run, controlled by Siri. To get this thing running, you have to install [HAP-NodeJS](https://github.com/KhaosT/HAP-NodeJS), a Node.js implementation of HomeKit Accessory Server.
 
 In my case I've installed HAP-NodeJS following the instructions from this web page (I've corrected some missed details):
+
 https://gist.github.com/elvisimprsntr/f23c76587d48be0ec4b9
 
 ## 1. Preparations
