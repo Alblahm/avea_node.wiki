@@ -30,9 +30,9 @@ Check the versions of the packages installed on your raspberry ...
 
     node -v && npm -v
 
-v4.2.1
+>v4.2.1
 
-2.14.7
+>2.14.7
 
 ## 2. Install HAP-NodeJS
 
