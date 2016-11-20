@@ -100,7 +100,8 @@ There you go!
 
 If you have more than one bulb try `dining_bulb_accessory.js`. Edit the file, make a copy and rename it for each bulb.
 
-    cp ../node_modules/avea_node/accessories/dining_bulb_accessory.js ./nameLightOne_accessory.js
+    cd ~/HAP-NodeJS
+    cp ./node_modules/avea_node/accessories/dining_bulb_accessory.js ./accessories/nameLightOne_accessory.js
 
 
   
