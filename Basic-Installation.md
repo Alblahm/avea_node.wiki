@@ -89,7 +89,8 @@ Have a look in the accessory folder. Maybe you want to move the fake devices to 
 
 Now place file `Sample_1Avea_EN_accessory.js` in the accessories folder.
 
-    cp ../node_modules/avea_node/accessories/Sample_1Avea_EN_accessory.js .
+    cd ~/HAP-NodeJS
+    cp ./node_modules/avea_node/accessories/Sample_1Avea_EN_accessory.js ./accessories/
 
 And now everything is ready to start the service.
 
