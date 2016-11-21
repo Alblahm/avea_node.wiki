@@ -2,7 +2,7 @@ Pages
 =====
 * [Basic Instalation](https://github.com/Alblahm/avea_node/wiki/Basic-Installation)
 
-* [Siri voice commands]
+* [Siri voice commands](https://github.com/Alblahm/avea_node/wiki/Siri-Voice-Commands)
 
 * [Make Hap-node a startup Service](https://github.com/Alblahm/avea_node/wiki/HowTo-add-HAP–NodeJS-as-a-service-at-startup-...)
 
