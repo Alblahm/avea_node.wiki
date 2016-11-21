@@ -1,8 +1,8 @@
 
 ### Siri Voice Commands 
-Here we show the list of Siri voice commands accepted with this accessory file.
+Here we show the list of Siri voice commands accepted with the sample accessory files included with this lib.
 
-The name asigned in the ios home app to this sample device is "Lámpara de Pie" and it is placed in a room called "Comedor" for the spanish version, if you use any other name or room use the name assigned instead of the name shown here.
+The name asigned in the ios home app to this sample device is "Lámpara de Pie" and it is placed in a room called "Comedor" for the spanish version, if you use any other name or room use the name assigned instead of the name shown here. You only need to change the name in the ios app to make siri identify this device, you dont need to change it inside the accessory file. Of course if you do it, then the change is going to be the default value.
 
 >> --------------------------------------------------
 
