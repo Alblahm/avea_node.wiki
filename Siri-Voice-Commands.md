@@ -1,5 +1,6 @@
 
-### Here we show the list of Siri voice commands accepted with this accessory file.
+### Siri Voice Commands 
+Here we show the list of Siri voice commands accepted with this accessory file.
 // ***********************************************************************************
 // The name asigned in the ios home app to this sample device is "Lámpara de Pie" and it is placed in a room called "Comedor" for the spanish version, 
 // if you use any other name or room use the name assigned instead of the name shown here. This section is only informative, there is no code here, so 
