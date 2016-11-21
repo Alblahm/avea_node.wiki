@@ -6,16 +6,16 @@ The name asigned in the ios home app to this sample device is "Lámpara de Pie" 
 
 >> --------------------------------------------------
 
-  Accessory room(english): "living-room"
-  Accessory room(spanish): "Comedor"
-   Accessory room(german): "Wohnzimmer"
-      Accessory room(...): "****"
+    Accessory room(english): "living-room"
+    Accessory room(spanish): "Comedor"
+     Accessory room(german): "Wohnzimmer"
+        Accessory room(...): "****"
 >> --------------------------------------------------
 
-  Accessory name(english): "lamp"
-  Accessory name(spanish): "Lámpara de Pie"
-   Accessory name(german): "Lampe"
-      Accessory name(...): "*****"
+    Accessory name(english): "lamp"
+    Accessory name(spanish): "Lámpara de Pie"
+     Accessory name(german): "Lampe"
+        Accessory name(...): "*****"
 >> --------------------------------------------------
 
        Command 1(english): "turn on the living room lamp"
