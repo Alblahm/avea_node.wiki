@@ -23,7 +23,7 @@ and paste the following
 Maybe you have to correct the path to `node` and to `BridgedCore.js`
 For _raspbian jessie_ this line will be:
 
-    ExecStart=/usr/bin/node /home/pi/HAP-NodeJS/BridgedCore.js
+    ExecStart=/usr/local/bin/node /home/pi/HAP-NodeJS/BridgedCore.js
 
 The first time run...
 
