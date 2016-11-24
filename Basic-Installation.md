@@ -60,7 +60,13 @@ Paste the avea_node lib inside the node_modules folder. You can do this with the
     cd ..
     root@osmc:/home/osmc/Hap-NodeJS/# npm rebuild all
 
-### 2.2. Help! I have errors!
+### 2.2 Let's get this thing started
+
+Start the service as super user (it's neccessary to access the bluetooth hardware) and check that everything was correctly installed.
+
+    sudo node BridgedCore.js
+
+### 2.3 Help! I have errors!
 
 If you have errors during compilation the solution is always the same: First check the error message and then add the module that generates the error. Maybe you have to remove the avea_node folder once again before adding requested modules:
 
@@ -74,9 +80,7 @@ Then repeat step 2.1 once again.
 
 Please, if everything works fine, take one minute more to place a comment here saying whether it worked or not. And include the version of kodi/osmc you have used. 
 
-Start the service as super user (it's neccessary to access the bluetooth hardware) and check that everything was correctly installed.
-
-    sudo node BridgedCore.js
+### 2.4 Let's talk to Siri
 
 To see the logs you can type
 
