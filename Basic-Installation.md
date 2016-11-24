@@ -68,7 +68,7 @@ Start the service as super user (it's neccessary to access the bluetooth hardwar
 
 ### 2.3 Help! I have errors!
 
-If you have errors during compilation the solution is always the same: First check the error message and then add the module that generates the error. Maybe you have to remove the avea_node folder once again before adding requested modules:
+If you have errors during the solution is always the same: First check the error message and then add the module that generates the error. Maybe you have to remove the avea_node folder once again before adding requested modules:
 
     rm -rf ./node_modules/avea_node
 
@@ -78,7 +78,7 @@ Now add the needed modules with
 
 Then repeat step 2.1 once again.
 
-Please, if everything works fine, take one minute more to place a comment here saying whether it worked or not. And include the version of kodi/osmc you have used. 
+Please, if everything works fine, take one minute to place a comment here saying whether it worked or not. And include the version of kodi/osmc/raspbian you are using. 
 
 ### 2.4 Let's talk to Siri
 
