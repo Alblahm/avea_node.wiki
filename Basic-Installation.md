@@ -79,7 +79,9 @@ This allows you to see the software output while you speak with siri. You can al
 [HowTo add HAP–NodeJS as a service at startup ...](https://github.com/Alblahm/avea_node/wiki/HowTo-add-HAP–NodeJS-as-a-service-at-startup-...)
 
 Now it's time to do a first test with your home app. Try to connect to the bridge and have a look on the fake devices.
-You find the pin you will be asked for in the file BridgedCore.js (default: 031-45-154).
+You find the pin you will be asked for in the file BridgedCore.js
+
+    default pin: 031-45-154
 
 ## 3. Configure your avea accessory file
 
