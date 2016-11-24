@@ -47,6 +47,8 @@ Add all the necessary packages...
     npm install onecolor
     npm install fast-srp-hap
     npm install buffer-shims
+    npm install winston
+    npm install promise-queue
     npm rebuild
 
 ### 2.1 Get the avea_node library
@@ -58,12 +60,17 @@ Paste the avea_node lib inside the node_modules folder. You can do this with the
     cd ..
     root@osmc:/home/osmc/Hap-NodeJS/# npm rebuild all
 
-If you have errors during compilation the solution is always the same. First check the error message and then add the module that generates the error. For sure during the instalation of this package is going to launch one error asking for the winston package and another one for the promise-queue.
-To solve this do:
+### 2.2. Help! I have errors!
 
-    cd /home/osmc/Hap-NodeJS/node_modules
-    root@osmc:/.../node_modules/npm install winston
-    root@osmc:/.../node_modules/npm install promise-queue
+If you have errors during compilation the solution is always the same: First check the error message and then add the module that generates the error. Maybe you have to remove the avea_node folder once again before adding requested modules:
+
+    rm -rf ./node_modules/avea_node
+
+Now add the needed modules with
+
+    npm install [requested module]
+
+Then repeat step 2.1 once again.
 
 Please, if everything works fine, take one minute more to place a comment here saying whether it worked or not. And include the version of kodi/osmc you have used. 
 
