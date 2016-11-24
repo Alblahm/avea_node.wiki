@@ -41,10 +41,12 @@ Add all the necessary packages...
     sudo npm install -g node-gyp
     git clone https://github.com/KhaosT/HAP-NodeJS.git
     cd HAP-NodeJS/
-    npm install node-persist && npm install srp && npm install mdns 
+    npm install node-persist && npm install mdns 
     npm install debug && npm install curve25519-n && npm install ip 
     npm install ed25519 && npm install request && npm install noble 
     npm install onecolor
+    npm install fast-srp-hap
+    npm install buffer-shims
     npm rebuild
 
 ### 2.1 Get the avea_node library
