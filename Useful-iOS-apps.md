@@ -3,4 +3,4 @@ Very fine and responsive color selection. It's amazing!
 
 * **Lights : Dynamic scenes for HomeKit**   
 Dynamic color changing. Very fast and responsible. Even disco lights are possible.  
-Could't believe it this avea thing can do this!
+Could't believe this avea thing can do this!
