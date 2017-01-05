@@ -8,7 +8,7 @@ This repository includes the libraries and sample files that you need to control
 
 This software is fully compatible with the kodi smart center. It has been tested under a raspberry pi 2 with the OSMC running connected to a Samsung tv. This service does not interferes with the normal behavior of the media center.
 
-This means that, if you already have a raspberry pi with kodi installed on it, then you only have to buy one light and install the software. It uses the bluetooth connection to send the commands to the light. If you have a raspberry pi 3, you dont need the bluetooth adapter. This version integrates the Bluetooth in the motherboard.
+This means that, if you already have a raspberry pi with kodi installed on it, then you only have to buy one light and install the software. It uses the bluetooth connection to send the commands to the light. If you have a raspberry pi 3, you dont need the bluetooth adapter. This version of raspberry integrates the Bluetooth in the motherboard.
 
 
 
